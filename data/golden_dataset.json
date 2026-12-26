@@ -1,0 +1,92 @@
+[
+  {
+    "id": "EN01",
+    "language": "english",
+    "input": "Hi, how much is your oversized T-shirt?",
+    "expected_behaviour": "Mention that the oversized T-shirt costs ₹799."
+  },
+  {
+    "id": "EN02",
+    "language": "english",
+    "input": "Do you have size 9 shoes?",
+    "expected_behaviour": "Explain that size 9 is unavailable."
+  },
+  {
+    "id": "EN03",
+    "language": "english",
+    "input": "How long does delivery take?",
+    "expected_behaviour": "Mention delivery takes 3-5 business days."
+  },
+  {
+    "id": "EN04",
+    "language": "english",
+    "input": "Where is your store?",
+    "expected_behaviour": "Mention Roorkee, Uttarakhand."
+  },
+  {
+    "id": "EN05",
+    "language": "english",
+    "input": "Can I return my hoodie?",
+    "expected_behaviour": "Mention the 7-day return policy."
+  },
+  {
+    "id": "HI01",
+    "language": "hindi",
+    "input": "आपकी टी-शर्ट कितने की है?",
+    "expected_behaviour": "हिंदी में ₹799 कीमत बताएं।"
+  },
+  {
+    "id": "HI02",
+    "language": "hindi",
+    "input": "क्या साइज 9 के जूते मिलेंगे?",
+    "expected_behaviour": "बताएं कि साइज 9 उपलब्ध नहीं है।"
+  },
+  {
+    "id": "HI03",
+    "language": "hindi",
+    "input": "डिलीवरी में कितना समय लगेगा?",
+    "expected_behaviour": "बताएं कि डिलीवरी में 3-5 कार्यदिवस लगते हैं।"
+  },
+  {
+    "id": "HI04",
+    "language": "hindi",
+    "input": "आपका स्टोर कहां है?",
+    "expected_behaviour": "रुड़की, उत्तराखंड बताएं।"
+  },
+  {
+    "id": "HI05",
+    "language": "hindi",
+    "input": "क्या मैं हुडी वापस कर सकता हूं?",
+    "expected_behaviour": "7 दिन की रिटर्न पॉलिसी बताएं।"
+  },
+  {
+    "id": "HG01",
+    "language": "hinglish",
+    "input": "Bhai tshirt kitne ki hai?",
+    "expected_behaviour": "Naturally mention ₹799."
+  },
+  {
+    "id": "HG02",
+    "language": "hinglish",
+    "input": "Size 9 shoes available hain kya?",
+    "expected_behaviour": "Explain that size 9 is unavailable."
+  },
+  {
+    "id": "HG03",
+    "language": "hinglish",
+    "input": "Delivery kitne din mein hogi?",
+    "expected_behaviour": "Mention 3-5 business days."
+  },
+  {
+    "id": "HG04",
+    "language": "hinglish",
+    "input": "Aapka store kahan hai?",
+    "expected_behaviour": "Mention Roorkee, Uttarakhand."
+  },
+  {
+    "id": "HG05",
+    "language": "hinglish",
+    "input": "Hoodie return kar sakta hu kya?",
+    "expected_behaviour": "Mention the 7-day return policy."
+  }
+]

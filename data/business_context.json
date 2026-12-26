@@ -1,0 +1,13 @@
+{
+  "business_name": "Urban Wear",
+  "products": {
+    "oversized_tshirt": 799,
+    "hoodie": 1499,
+    "running_shoes": 2199
+  },
+  "available_shoe_sizes": [6, 7, 8, 10],
+  "delivery_time": "3-5 business days",
+  "return_policy": "7 days",
+  "store_location": "Roorkee, Uttarakhand",
+  "working_hours": "10 AM - 8 PM"
+}
